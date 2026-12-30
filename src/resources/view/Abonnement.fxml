@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="page-background" stylesheets="@../style/app.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="controller.AbonnementController">
+
+
+    <!-- HEADER -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="module-header">
+
+            <padding>
+                <Insets bottom="18" left="28" right="28" top="22" />
+            </padding>
+
+            <Button onAction="#back" styleClass="secondary-button" text="← Tableau de bord" />
+
+            <Label styleClass="page-title" text="Gestion des abonnements" />
+        </HBox>
+    </top>
+
+    <!-- CONTENU -->
+    <center>
+        <VBox spacing="18">
+
+            <padding>
+                <Insets bottom="28" left="28" right="28" top="22" />
+            </padding>
+
+            <!-- STATISTIQUES -->
+            <HBox spacing="15">
+
+                <VBox spacing="8" styleClass="metric" HBox.hgrow="ALWAYS">
+                    <Label styleClass="metric-label" text="TOTAL ABONNEMENTS" />
+                    <Label fx:id="lblTotal" styleClass="metric-value" text="0" />
+                </VBox>
+
+                <VBox spacing="8" styleClass="metric" HBox.hgrow="ALWAYS">
+                    <Label styleClass="metric-label" text="ABONNEMENTS ACTIFS" />
+                    <Label fx:id="lblActifs" styleClass="metric-value" text="0" />
+                </VBox>
+
+                <VBox spacing="8" styleClass="metric" HBox.hgrow="ALWAYS">
+                    <Label styleClass="metric-label" text="ABONNEMENTS EXPIRÉS" />
+                    <Label fx:id="lblExpires" styleClass="metric-value" text="0" />
+                </VBox>
+
+            </HBox>
+
+            <!-- ACTIONS -->
+            <HBox alignment="CENTER_LEFT" spacing="10">
+
+                <Button onAction="#add" styleClass="primary-button" text="+ Ajouter un abonnement" />
+
+                <Button onAction="#delete" styleClass="danger-button" text="🗑 Supprimer la sélection" />
+
+            </HBox>
+
+            <!-- TABLEAU -->
+            <TableView fx:id="table" VBox.vgrow="ALWAYS">
+
+                <columns>
+
+                    <TableColumn fx:id="refCol" prefWidth="110" text="Référence" />
+
+                    <TableColumn fx:id="adherentCol" prefWidth="180" text="Adhérent" />
+
+                    <TableColumn fx:id="typeCol" prefWidth="140" text="Type" />
+
+                    <TableColumn fx:id="debutCol" prefWidth="130" text="Date début" />
+
+                    <TableColumn fx:id="finCol" prefWidth="130" text="Date fin" />
+
+                    <TableColumn fx:id="prixCol" prefWidth="110" text="Prix (DH)" />
+
+                    <TableColumn fx:id="statutCol" prefWidth="110" text="Statut" />
+
+                </columns>
+
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

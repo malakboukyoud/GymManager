@@ -1,0 +1,1053 @@
+
+/* ========================================
+   1. GENERAL
+======================================== */
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f4f3ed;
+    -fx-text-fill: #192f27;
+}
+
+.page-background {
+    -fx-background-color: #f4f3ed;
+}
+
+/* ========================================
+   2. SIDEBAR
+======================================== */
+
+.sidebar,
+.login-panel {
+    -fx-background-color: #102c23;
+}
+
+.side-brand {
+    -fx-text-fill: #d2f36b;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.side-caption,
+.hero-eyebrow {
+    -fx-text-fill: #d2f36b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.nav-button,
+.logout-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dce8df;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 14;
+    -fx-background-radius: 9;
+    -fx-cursor: hand;
+    -fx-font-size: 13px;
+}
+
+.nav-button:hover,
+.logout-button:hover {
+    -fx-background-color: #234738;
+}
+
+.nav-button.active {
+    -fx-background-color: #d2f36b;
+    -fx-text-fill: #102c23;
+    -fx-font-weight: bold;
+}
+
+/* ========================================
+   3. HEADER
+======================================== */
+
+.module-header {
+    -fx-background-color: #faf9f3;
+    -fx-border-color: transparent transparent #dedfd4 transparent;
+}
+
+.page-title,
+.section-title {
+    -fx-text-fill: #192f27;
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+/* ========================================
+   4. DASHBOARD HERO
+======================================== */
+
+.hero {
+    -fx-background-color: #173b30;
+    -fx-background-radius: 18;
+    -fx-padding: 26;
+}
+
+.hero-title {
+    -fx-text-fill: #f5f7e9;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+
+.hero-desc {
+    -fx-text-fill: #c5d6c6;
+    -fx-font-size: 14px;
+}
+
+/* ========================================
+   5. STATISTICS CARDS
+======================================== */
+
+.metric,
+.content-card {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 13;
+    -fx-background-radius: 13;
+    -fx-padding: 18;
+}
+
+.metric-label {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.metric-value {
+    -fx-text-fill: #173b30;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+/* ========================================
+   6. BUTTONS
+======================================== */
+
+.primary-button {
+    -fx-background-color: #d2f36b;
+    -fx-text-fill: #102c23;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9;
+    -fx-padding: 11 18;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #c4e85b;
+}
+
+.secondary-button {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-text-fill: #173b30;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-padding: 10 14;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #eef0e5;
+}
+
+.danger-button {
+    -fx-background-color: #f8e1dc;
+    -fx-text-fill: #9e4938;
+    -fx-background-radius: 9;
+    -fx-padding: 10 14;
+    -fx-cursor: hand;
+}
+
+.danger-button:hover {
+    -fx-background-color: #f2d1c9;
+}
+
+/* ========================================
+   7. TABLE VIEW
+======================================== */
+
+.table-view {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #eef0e5;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #eef0e5;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #fffefa;
+    -fx-border-color: transparent transparent #e8e8df transparent;
+    -fx-cell-size: 40px;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #e7edd7;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #f4f5ec;
+}
+
+/* ========================================
+   8. FORM FIELDS
+======================================== */
+
+.text-field,
+.password-field,
+.text-area,
+.combo-box,
+.date-picker {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8;
+    -fx-text-fill: #192f27;
+}
+
+.text-field:focused,
+.password-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #173b30;
+    -fx-border-width: 1.5;
+}
+
+/* ========================================
+   9. LABELS AND MESSAGES
+======================================== */
+
+.field-label {
+    -fx-text-fill: #192f27;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.muted {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 13px;
+}
+
+.error-label {
+    -fx-text-fill: #b54736;
+    -fx-font-size: 12px;
+}
+
+.success-label {
+    -fx-text-fill: #28754b;
+    -fx-font-size: 12px;
+}
+
+/* ========================================
+   10. LOGIN COMPONENTS
+======================================== */
+
+.login-root {
+    -fx-background-color: #fffefa;
+}
+
+.login-mark {
+    -fx-background-color: #d2f36b;
+    -fx-text-fill: #102c23;
+    -fx-padding: 12 20;
+    -fx-background-radius: 14;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.brand-title {
+    -fx-text-fill: #f5f7e9;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.login-subtitle,
+.copyright {
+    -fx-text-fill: #a5bcae;
+    -fx-font-size: 11px;
+}
+
+/* ========================================
+   11. SCROLLBAR
+======================================== */
+
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #c8d0c0;
+    -fx-background-radius: 10;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #9eae99;
+}
+
+/* =====================================
+   FORMULAIRE NOUVELLE SOUSCRIPTION
+===================================== */
+
+.subscription-dialog {
+    -fx-background-color: #fffefa;
+}
+
+.subscription-dialog > *.header-panel {
+    -fx-background-color: #f4f3ed;
+    -fx-padding: 20 22 18 22;
+}
+
+.subscription-dialog > *.header-panel .label {
+    -fx-text-fill: #173b30;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.subscription-dialog .content {
+    -fx-background-color: #fffefa;
+    -fx-padding: 20 22 20 22;
+}
+
+.subscription-form {
+    -fx-background-color: #fffefa;
+    -fx-hgap: 15;
+    -fx-vgap: 18;
+}
+
+.subscription-form .label {
+    -fx-text-fill: #35483d;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* CHAMPS DE SAISIE */
+
+.subscription-dialog .text-field,
+.subscription-dialog .combo-box,
+.subscription-dialog .date-picker {
+    -fx-background-color: #f7f7ef;
+    -fx-border-color: #d9ddcf;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-pref-height: 40px;
+    -fx-font-size: 12px;
+}
+
+.subscription-dialog .text-field {
+    -fx-padding: 10 12;
+}
+
+.subscription-dialog .combo-box:hover,
+.subscription-dialog .date-picker:hover,
+.subscription-dialog .text-field:hover {
+    -fx-border-color: #a6bd72;
+}
+
+.subscription-dialog .combo-box:focused,
+.subscription-dialog .date-picker:focused,
+.subscription-dialog .text-field:focused {
+    -fx-border-color: #8eae43;
+    -fx-border-width: 1.5;
+}
+
+/* LISTES DEROULANTES */
+
+.subscription-dialog .combo-box .list-cell {
+    -fx-text-fill: #173b30;
+    -fx-font-size: 12px;
+}
+
+.subscription-dialog .combo-box-popup .list-view {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+}
+
+.subscription-dialog .combo-box-popup .list-cell:hover {
+    -fx-background-color: #eef3df;
+}
+
+/* DATE PICKER */
+
+.subscription-dialog .date-picker .arrow-button {
+    -fx-background-color: #e9efd9;
+    -fx-background-radius: 0 7 7 0;
+}
+
+.subscription-dialog .date-picker .arrow-button:hover {
+    -fx-background-color: #d2f36b;
+}
+
+/* CHAMP DATE FIN DESACTIVE */
+
+.subscription-dialog .date-picker:disabled {
+    -fx-opacity: 0.75;
+    -fx-background-color: #eeefe8;
+}
+
+/* BOUTONS */
+
+.subscription-dialog .button {
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 22;
+    -fx-background-radius: 8;
+}
+
+.subscription-dialog .button:default {
+    -fx-background-color: #d2f36b;
+    -fx-text-fill: #102c23;
+}
+
+.subscription-dialog .button:default:hover {
+    -fx-background-color: #c4e85b;
+}
+
+.subscription-dialog .button:cancel {
+    -fx-background-color: #f4f3ed;
+    -fx-text-fill: #35483d;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 8;
+}
+
+.subscription-dialog .button:cancel:hover {
+    -fx-background-color: #e9e9df;
+}
+
+
+/* ===== GYM MANAGER ALERTS ===== */
+
+.gym-alert {
+    -fx-background-color: #fffefa;
+    -fx-background-radius: 14px;
+    -fx-border-color: #e8e9df;
+    -fx-border-radius: 14px;
+    -fx-border-width: 1px;
+}
+
+.gym-alert .header-panel {
+    -fx-background-color: #f4f3ed;
+    -fx-background-radius: 14px 14px 0 0;
+    -fx-padding: 18px;
+}
+
+.gym-alert .header-panel .label {
+    -fx-text-fill: #102c23;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.gym-alert .content.label {
+    -fx-text-fill: #46564d;
+    -fx-font-size: 13px;
+    -fx-padding: 15px;
+}
+
+.gym-alert .button {
+    -fx-background-color: #102c23;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 22px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.gym-alert .button:hover {
+    -fx-background-color: #244b3b;
+}
+
+/* ========================================
+   NOTIFICATIONS PAGE
+======================================== */
+
+.alertes-page {
+    -fx-background-color: #fffefa;
+    -fx-font-family: "Segoe UI";
+}
+
+.alertes-header {
+    -fx-background-color: #fffefa;
+}
+
+.alertes-page .page-title {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #183c2c;
+}
+
+.page-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #849188;
+}
+
+.unread-counter {
+    -fx-background-color: #edf4e8;
+    -fx-text-fill: #315c3e;
+    -fx-padding: 9 15;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+}
+
+.search-container {
+    -fx-background-color: #f5f6f1;
+    -fx-background-radius: 10;
+    -fx-border-color: #e5e9df;
+    -fx-border-radius: 10;
+    -fx-pref-height: 45px;
+}
+
+.search-icon {
+    -fx-font-size: 22px;
+    -fx-text-fill: #55715e;
+}
+
+.search-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-prompt-text-fill: #9aa49b;
+    -fx-font-size: 13px;
+}
+
+.alertes-page .filter-button {
+    -fx-background-color: #f2f4ee;
+    -fx-text-fill: #526657;
+    -fx-background-radius: 20;
+    -fx-padding: 9 18;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+
+.alertes-page .filter-active {
+    -fx-background-color: #234b35;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.alertes-page .section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #234b35;
+}
+
+.total-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #929b91;
+}
+
+.notifications-list-container {
+    -fx-background-color: transparent;
+}
+
+.notifications-list {
+    -fx-padding: 5;
+}
+
+.notifications-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+}
+
+.notifications-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.notification-details {
+    -fx-background-color: #f7f8f2;
+    -fx-background-radius: 15;
+    -fx-padding: 22;
+    -fx-border-color: #e9ede4;
+    -fx-border-radius: 15;
+}
+
+.detail-type {
+    -fx-background-color: #e9f1e6;
+    -fx-text-fill: #315c3e;
+    -fx-padding: 6 12;
+    -fx-background-radius: 15;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.detail-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #203e2e;
+}
+
+.detail-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #55715e;
+}
+
+.detail-message {
+    -fx-font-size: 13px;
+    -fx-text-fill: #68766b;
+}
+
+/* BOUTONS NOTIFICATIONS */
+
+.alertes-page .primary-button {
+    -fx-background-color: #234b35;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 11;
+    -fx-cursor: hand;
+}
+
+.alertes-page .primary-button:hover {
+    -fx-background-color: #315f43;
+}
+
+.alertes-page .secondary-button {
+    -fx-background-color: #e8eee3;
+    -fx-text-fill: #315c3e;
+    -fx-background-radius: 8;
+    -fx-padding: 11;
+    -fx-cursor: hand;
+}
+
+.delete-button {
+    -fx-background-color: #f4e9e5;
+    -fx-text-fill: #985d4d;
+    -fx-background-radius: 8;
+    -fx-padding: 11;
+    -fx-cursor: hand;
+}
+
+
+/* ========================================
+   NOTIFICATION CARDS
+======================================== */
+
+/* Carte non lue */
+.notification-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-border-color: #E2E6DD;
+    -fx-padding: 15;
+    -fx-cursor: hand;
+}
+/* NOUVEL ADHERENT : LIME */
+.notification-adherent .notification-title,
+.notification-adherent .notification-type {
+    -fx-text-fill: #2E7D32;
+}
+
+/* ABONNEMENT EXPIRE : ROUGE */
+.notification-expire .notification-title,
+.notification-expire .notification-type {
+    -fx-text-fill: #B83232;
+}
+
+/* EXPIRATION PROCHE : JAUNE */
+.notification-expire-bientot .notification-title,
+.notification-expire-bientot .notification-type {
+    -fx-text-fill: #D6A928;
+}
+
+/* PAIEMENT : ORANGE */
+.notification-paiement .notification-title,
+.notification-paiement .notification-type {
+    -fx-text-fill: #E58A35;
+}
+
+/* TITRE */
+.notification-title {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* MESSAGE */
+.notification-message {
+    -fx-font-size: 12px;
+    -fx-text-fill: #526052;
+}
+
+/* TYPE */
+.notification-type {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #52633D;
+}
+
+/* DATE */
+.notification-date {
+    -fx-font-size: 10px;
+    -fx-text-fill: #68766B;
+}
+
+/* HOVER */
+.notification-card:hover {
+    -fx-background-color: #F8F9F5;
+    -fx-border-color: #C8D2BE;
+}
+
+/* NOTIFICATION LUE */
+.notification-card.notification-lue {
+    -fx-background-color: #EAEDE5;
+    -fx-border-color: #D5DAD0;
+}
+
+/* MESSAGE ET DATE D'UNE NOTIFICATION LUE */
+.notification-card.notification-lue .notification-message,
+.notification-card.notification-lue .notification-date {
+    -fx-text-fill: #858D82;
+}
+.button.archive-button {
+    -fx-background-color: #D2F36B;
+    -fx-text-fill: #102C23;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: transparent;
+    -fx-opacity: 1;
+}
+
+.button.archive-button:hover {
+    -fx-background-color: #BDE94D;
+}
+
+.button.archive-button:pressed {
+    -fx-background-color: #A8D83C;
+}
+/* BOUTON SUPPRIMER */
+
+.button.supprimer-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #B83232;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #B83232;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+
+.button.supprimer-button:hover {
+    -fx-background-color: #FCE8E8;
+    -fx-text-fill: #9F2525;
+}
+
+/* ========================================
+   DASHBOARD — AJOUT
+======================================== */
+
+.dashboard-root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f4f3ed;
+}
+
+.dashboard-root .page-background,
+.dashboard-root .dashboard-scroll,
+.dashboard-root .dashboard-scroll > .viewport {
+    -fx-background-color: #f4f3ed;
+}
+
+.dashboard-root .dashboard-scroll {
+    -fx-border-color: transparent;
+}
+
+/* SIDEBAR */
+
+.dashboard-root .sidebar {
+    -fx-background-color: #102c23;
+}
+
+.dashboard-root .side-brand {
+    -fx-text-fill: #d2f36b;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .side-caption {
+    -fx-text-fill: #a5bcae;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .nav-caption {
+    -fx-padding: 24 12 7 12;
+}
+
+.dashboard-root .nav-button,
+.dashboard-root .logout-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dce8df;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 12 14;
+    -fx-background-radius: 9;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.dashboard-root .nav-button:hover,
+.dashboard-root .logout-button:hover {
+    -fx-background-color: #234738;
+}
+
+.dashboard-root .nav-button.active {
+    -fx-background-color: #d2f36b;
+    -fx-text-fill: #102c23;
+    -fx-font-weight: bold;
+}
+
+/* HEADER */
+
+.dashboard-root .breadcrumb {
+    -fx-padding: 0 0 2 0;
+}
+
+.dashboard-root .breadcrumb .label {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 12px;
+}
+
+/* HERO */
+
+.dashboard-root .hero {
+    -fx-background-color: #173b30;
+    -fx-background-radius: 18;
+    -fx-padding: 26;
+    -fx-min-height: 150;
+}
+
+.dashboard-root .hero-eyebrow {
+    -fx-text-fill: #d2f36b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .hero-title {
+    -fx-text-fill: #f5f7e9;
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .hero-desc {
+    -fx-text-fill: #c5d6c6;
+    -fx-font-size: 14px;
+}
+
+.dashboard-root .hero-badge {
+    -fx-background-color: #294f3b;
+    -fx-background-radius: 100;
+    -fx-text-fill: #d2f36b;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 24 18;
+}
+
+/* STATISTICS */
+
+.dashboard-root .metric,
+.dashboard-root .content-card {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 13;
+    -fx-background-radius: 13;
+    -fx-padding: 18;
+}
+
+.dashboard-root .metric-label {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .metric-value,
+.dashboard-root .revenue-total {
+    -fx-text-fill: #173b30;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .metric-note {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 12px;
+}
+
+.dashboard-root .section-tag {
+    -fx-text-fill: #52724e;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .section-title {
+    -fx-text-fill: #173b30;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+/* BUTTONS */
+
+.dashboard-root .primary-button,
+.dashboard-root .secondary-button {
+    -fx-background-radius: 9;
+    -fx-padding: 10 16;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.dashboard-root .primary-button {
+    -fx-background-color: #d2f36b;
+    -fx-text-fill: #102c23;
+}
+
+.dashboard-root .primary-button:hover {
+    -fx-background-color: #c4e85b;
+}
+
+.dashboard-root .secondary-button {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 9;
+    -fx-text-fill: #173b30;
+}
+
+.dashboard-root .secondary-button:hover {
+    -fx-background-color: #eef0e5;
+}
+
+/* COMBOBOX */
+
+.dashboard-root .combo-box {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 5;
+}
+
+/* GRAPHIC */
+
+.dashboard-root .chart {
+    -fx-background-color: transparent;
+    -fx-padding: 4;
+}
+
+.dashboard-root .chart-plot-background {
+    -fx-background-color: #fffefa;
+}
+
+.dashboard-root .chart-vertical-grid-lines {
+    -fx-stroke: transparent;
+}
+
+.dashboard-root .chart-horizontal-grid-lines {
+    -fx-stroke: #e4e8dc;
+}
+
+.dashboard-root .default-color0.chart-bar {
+    -fx-bar-fill: #8ba951;
+}
+
+.dashboard-root .axis {
+    -fx-tick-label-fill: #68746b;
+    -fx-font-size: 10px;
+}
+
+/* TABLE */
+
+.dashboard-root .table-view {
+    -fx-background-color: #fffefa;
+    -fx-border-color: #dedfd4;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+}
+
+.dashboard-root .table-view .column-header-background,
+.dashboard-root .table-view .column-header,
+.dashboard-root .table-view .filler {
+    -fx-background-color: #eef0e5;
+}
+
+.dashboard-root .table-view .column-header .label {
+    -fx-text-fill: #68746b;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .table-row-cell {
+    -fx-background-color: #fffefa;
+    -fx-border-color: transparent transparent #e8e8df transparent;
+    -fx-cell-size: 36;
+}
+
+.dashboard-root .table-row-cell:filled:hover {
+    -fx-background-color: #f4f5ec;
+}
+
+.dashboard-root .table-row-cell:filled:selected {
+    -fx-background-color: #e7edd7;
+}
+
+/* ALERTES */
+
+.dashboard-root .alert-item {
+    -fx-background-color: #f7f8f2;
+    -fx-background-radius: 9;
+    -fx-padding: 10 12;
+}
+
+.dashboard-root .alert-title {
+    -fx-text-fill: #93691e;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .alert-expired {
+    -fx-text-fill: #9e4938;
+}
+
+.dashboard-root .alert-detail {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 11px;
+}
+
+/* FOOTER */
+
+.dashboard-root .copyright {
+    -fx-text-fill: #68746b;
+    -fx-font-size: 11px;
+}
+
+/* SCROLLBAR */
+
+.dashboard-root .scroll-bar .thumb {
+    -fx-background-color: #c8d0c0;
+    -fx-background-radius: 10;
+}
+.dashboard-root .logo-gym {
+    -fx-fill: #D2F36B;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-root .logo-manager {
+    -fx-fill: #000000;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}

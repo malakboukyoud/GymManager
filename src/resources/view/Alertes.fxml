@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="alertes-page" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AlertesController">
+
+    <!-- ============================= -->
+    <!-- HEADER -->
+    <!-- ============================= -->
+
+    <top>
+
+        <VBox spacing="18" styleClass="alertes-header">
+
+            <padding>
+                <Insets bottom="15" left="35" right="35" top="28" />
+            </padding>
+
+            <!-- TITRE ET COMPTEUR -->
+
+            <HBox alignment="CENTER_LEFT">
+
+                <VBox spacing="5">
+
+                    <Label styleClass="page-title" text="Notifications" />
+
+                    <Label styleClass="page-subtitle" text="Consultez les alertes de votre salle" />
+
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS" />
+
+                <Label fx:id="lblNonLues" styleClass="unread-counter" text="0 non lues" />
+
+            </HBox>
+
+            <!-- BARRE DE RECHERCHE -->
+
+            <HBox alignment="CENTER_LEFT" spacing="12">
+
+                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="search-container" HBox.hgrow="ALWAYS">
+
+                    <padding>
+                        <Insets bottom="0" left="15" right="15" top="0" />
+                    </padding>
+
+                    <Label styleClass="search-icon" text="⌕" />
+
+                    <TextField fx:id="txtRecherche" promptText="Rechercher dans les alertes..." styleClass="search-field" HBox.hgrow="ALWAYS" />
+
+                </HBox>
+
+            </HBox>
+
+            <!-- FILTRES -->
+
+            <HBox alignment="CENTER_LEFT" spacing="10">
+
+                <Button fx:id="btnToutes" onAction="#afficherToutes" styleClass="filter-button, filter-active" text="Toutes" />
+
+                <Button fx:id="btnNonLues" onAction="#afficherNonLues" styleClass="filter-button" text="Non lues" />
+
+                <Button fx:id="btnImportantes" onAction="#afficherImportantes" styleClass="filter-button" text="Importantes" />
+
+                <Button fx:id="btnArchivees" onAction="#afficherArchivees" styleClass="filter-button" text="Archivées" />
+
+            </HBox>
+
+        </VBox>
+
+    </top>
+
+    <!-- ============================= -->
+    <!-- CENTRE -->
+    <!-- ============================= -->
+
+    <center>
+
+        <HBox spacing="20">
+
+            <padding>
+                <Insets bottom="30" left="35" right="35" top="15" />
+            </padding>
+
+            <!-- LISTE DES NOTIFICATIONS -->
+
+            <VBox spacing="12" styleClass="notifications-list-container" HBox.hgrow="ALWAYS">
+
+                <HBox alignment="CENTER_LEFT">
+
+                    <Label fx:id="lblTitreListe" styleClass="section-title" text="Toutes les notifications" />
+
+                    <Region HBox.hgrow="ALWAYS" />
+
+                    <Label fx:id="lblTotal" styleClass="total-label" text="0 alertes" />
+
+                </HBox>
+
+                <ScrollPane fitToWidth="true" styleClass="notifications-scroll" VBox.vgrow="ALWAYS">
+
+                    <content>
+
+                        <VBox fx:id="listeNotifications" spacing="10" styleClass="notifications-list" />
+
+                    </content>
+
+                </ScrollPane>
+
+            </VBox>
+
+            <!-- DETAILS DE LA NOTIFICATION -->
+
+            <VBox minWidth="300" prefWidth="340" spacing="18" styleClass="notification-details">
+
+                <Label styleClass="section-title" text="Détails de la notification" />
+
+                <VBox spacing="12" VBox.vgrow="ALWAYS">
+
+                    <Label fx:id="lblType" styleClass="detail-type" text="Notification" />
+
+                    <Label fx:id="lblTitreDetail" styleClass="detail-title" text="Sélectionnez une notification" wrapText="true" />
+
+                    <Label styleClass="detail-label" text="Message" />
+
+                    <Label fx:id="lblMessageDetail" styleClass="detail-message" text="Les détails apparaîtront ici." wrapText="true" />
+
+                    <Separator />
+
+                    <Label styleClass="detail-label" text="Date de création" />
+
+                    <Label fx:id="lblDateDetail" styleClass="detail-message" text="-" wrapText="true" />
+
+                </VBox>
+
+                <!-- ACTIONS -->
+
+                <VBox spacing="10">
+
+				<Button fx:id="btnArchiver"
+				        maxWidth="Infinity"
+				        onAction="#archiverNotification"
+				        styleClass="archive-button"
+				        text="Archiver" />
+
+                <Button fx:id="btnSupprimer"
+					     maxWidth="Infinity"
+					        onAction="#supprimerNotification"
+					        styleClass="supprimer-button"
+					        text="Supprimer" />
+
+                </VBox>
+
+            </VBox>
+
+        </HBox>
+
+    </center>
+
+</BorderPane>

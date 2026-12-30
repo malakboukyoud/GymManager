@@ -1,0 +1,194 @@
+
+/* GENERAL */
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #fffefa;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    -fx-background-color: #fffefa;
+    -fx-padding: 55 65 55 65;
+    -fx-spacing: 12;
+}
+/* LOGO */
+.logo-gym {
+    -fx-font-family: "Arial";
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #C7EC5E;
+}
+
+.logo-manager {
+    -fx-font-family: "Arial";
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+
+.logo-subtitle {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #999e99;
+}
+/* TITRE CONNEXION */
+.main-title {
+    -fx-font-size: 55px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #000000;
+}
+/* SECTION */
+.section-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #536f43;
+}
+
+.description {
+    -fx-font-size: 17px;
+    -fx-text-fill: #777f7a;
+}
+
+.field-label {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #183d30;
+}
+
+/* INPUTS */
+.login-field {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d8d9d3;
+    -fx-border-radius: 13px;
+    -fx-background-radius: 13px;
+    -fx-padding: 14px;
+    -fx-font-size: 16px;
+}
+
+.login-field:focused {
+    -fx-border-color: #a6d84b;
+    -fx-border-width: 2px;
+}
+
+/* BUTTON */
+.login-button {
+    -fx-background-color: #173f32;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14px;
+    -fx-cursor: hand;
+}
+.login-button:hover {
+    -fx-background-color: #285c43;
+}
+/* MESSAGE DE CONNEXION */
+.login-message {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 14px;
+    -fx-background-radius: 9px;
+}
+
+.login-message.error {
+    -fx-text-fill: #bd4940;
+    -fx-background-color: #fcebea;
+}
+
+.login-message.success {
+    -fx-text-fill: #287447;
+    -fx-background-color: #e8f5eb;
+}
+
+.login-message.warning {
+    -fx-text-fill: #a56b16;
+    -fx-background-color: #fff3d9;
+}
+
+
+/* RIGHT PANEL */
+.right-panel {
+    -fx-background-color: #143c30;
+    -fx-padding: 35 45 35 45;
+    -fx-alignment: CENTER-LEFT;
+}
+
+.gym-image {
+    -fx-preserve-ratio: true;
+}
+
+.right-title {
+    -fx-font-size: 58px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f3f5df;
+}
+
+.right-description {
+    -fx-font-size: 17px;
+    -fx-text-fill: #c4d8c7;
+}
+
+.right-small {
+    -fx-font-size: 14px;
+    -fx-text-fill: #b7cbbd;
+}
+/* NOTIFICATION ITEM */
+.notification-item {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #E8EDE2;
+    -fx-border-width: 1;
+    -fx-padding: 15;
+    -fx-spacing: 8;
+}
+
+/* NOUVEL ADHERENT */
+.notification-adherent {
+    -fx-border-color: #C7EC5E;
+    -fx-border-width: 0 0 0 5;
+}
+
+/* ABONNEMENT EXPIRE */
+.notification-expire {
+    -fx-border-color: #E8A0A0;
+    -fx-border-width: 0 0 0 5;
+}
+
+/* ABONNEMENT EXPIRE BIENTOT */
+.notification-expire-bientot {
+    -fx-border-color: #F4D58D;
+    -fx-border-width: 0 0 0 5;
+}
+
+/* PAIEMENT EN ATTENTE */
+.notification-paiement {
+    -fx-border-color: #F2B880;
+    -fx-border-width: 0 0 0 5;
+}
+
+/* NOTIFICATION LUE */
+.notification-lue {
+    -fx-background-color: #F5F6F2;
+    -fx-opacity: 0.75;
+}
+
+/* TITRE */
+.notification-title {
+    -fx-text-fill: #263522;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* MESSAGE */
+.notification-message {
+    -fx-text-fill: #777F70;
+    -fx-font-size: 12px;
+}
+
+/* LIME ACCENT */
+.lime-accent {
+    -fx-background-color: #C7EC5E;
+    -fx-text-fill: #263522;
+}

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.text.TextFlow?>
+
+<BorderPane prefHeight="800" prefWidth="1200" styleClass="dashboard-root" stylesheets="@../style/app.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.DashboardController">
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="dashboard-scroll">
+
+            <VBox spacing="18" styleClass="page-background">
+
+                <padding>
+                    <Insets bottom="26" left="28" right="28" top="26" />
+                </padding>
+
+                <!-- HEADER -->
+
+                <HBox alignment="CENTER_LEFT" styleClass="breadcrumb">
+				 <TextFlow styleClass="logo" />
+                    <Region HBox.hgrow="ALWAYS" />
+                    <Label fx:id="dateLabel" />
+                </HBox>
+
+                <!-- HERO -->
+
+                <HBox alignment="CENTER_LEFT" spacing="18" styleClass="hero">
+
+                    <VBox spacing="7" HBox.hgrow="ALWAYS">
+                        <Label styleClass="hero-eyebrow" text="ESPACE DE GESTION" />
+
+                        <Label styleClass="hero-title" text="Tableau de bord" />
+
+                        <Label styleClass="hero-desc" text="Vue d’ensemble de votre salle et de son activité." wrapText="true" />
+                    </VBox>
+
+                </HBox>
+
+                <!-- STATISTIQUES -->
+
+                <GridPane hgap="12" vgap="12">
+
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+                        <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+                        <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+                        <ColumnConstraints hgrow="ALWAYS" percentWidth="25" />
+                    </columnConstraints>
+
+                    <VBox spacing="5" styleClass="metric">
+                        <Label styleClass="metric-label" text="ADHÉRENTS" />
+                        <Label fx:id="adherentsCount" styleClass="metric-value" text="—" />
+                        <Label styleClass="metric-note" text="Total des adhérents" />
+                    </VBox>
+
+                    <VBox spacing="5" styleClass="metric" GridPane.columnIndex="1">
+                        <Label styleClass="metric-label" text="ABONNEMENTS ACTIFS" wrapText="true" />
+                        <Label fx:id="abonnementsCount" styleClass="metric-value" text="—" />
+                        <Label styleClass="metric-note" text="En cours de validité" />
+                    </VBox>
+
+                    <VBox spacing="5" styleClass="metric" GridPane.columnIndex="2">
+                        <Label styleClass="metric-label" text="REVENUS" />
+                        <Label fx:id="revenusCount" styleClass="metric-value" text="—" />
+                        <Label styleClass="metric-note" text="Ce mois-ci" />
+                    </VBox>
+
+                    <VBox spacing="5" styleClass="metric" GridPane.columnIndex="3">
+                        <Label styleClass="metric-label" text="À RENOUVELER (7 J)" wrapText="true" />
+                        <Label fx:id="renewCount" styleClass="metric-value" text="—" />
+                        <Label styleClass="metric-note" text="Prochains 7 jours" />
+                    </VBox>
+               <rowConstraints>
+                  <RowConstraints />
+               </rowConstraints>
+
+                </GridPane>
+
+                <!-- GRAPHIQUE -->
+
+                <VBox spacing="8" styleClass="content-card">
+
+                    <HBox alignment="CENTER_LEFT">
+
+                        <VBox spacing="3" HBox.hgrow="ALWAYS">
+                            <Label styleClass="section-tag" text="FINANCES" />
+                            <Label styleClass="section-title" text="Évolution des revenus" />
+                        </VBox>
+
+                        <ComboBox fx:id="yearSelector" onAction="#changeYear" prefWidth="100" />
+
+                    </HBox>
+
+                    <Label fx:id="revenueTotal" styleClass="revenue-total" text="—" />
+
+                    <Label styleClass="metric-note" text="Revenus mensuels · MAD" />
+
+                    <BarChart fx:id="revenueChart" animated="false" barGap="2" categoryGap="10" legendVisible="false" prefHeight="220">
+
+                        <xAxis>
+                            <CategoryAxis side="BOTTOM" />
+                        </xAxis>
+
+                        <yAxis>
+                            <NumberAxis forceZeroInRange="true" side="LEFT" />
+                        </yAxis>
+
+                    </BarChart>
+
+                </VBox>
+
+                <!-- ALERTES -->
+
+                <VBox spacing="9" styleClass="content-card">
+
+                    <Label styleClass="section-tag" text="SUIVI" />
+                    <Label styleClass="section-title" text="Alertes d’échéance" />
+
+                    <VBox fx:id="alertList" spacing="6" />
+
+                    <Button onAction="#alertes" styleClass="secondary-button" text="Voir les alertes" />
+
+                </VBox>
+
+                <!-- DERNIERS ADHÉRENTS -->
+
+                <VBox spacing="10" styleClass="content-card">
+
+                    <HBox alignment="CENTER_LEFT">
+
+                        <VBox spacing="3" HBox.hgrow="ALWAYS">
+                            <Label styleClass="section-tag" text="ANNUAIRE" />
+                            <Label styleClass="section-title" text="Derniers adhérents" />
+                        </VBox>
+
+                        <Button onAction="#adherents" styleClass="secondary-button" text="Voir les adhérents" />
+
+                    </HBox>
+
+                    <TableView fx:id="membersTable" prefHeight="230">
+
+                        <placeholder>
+                            <Label text="Aucun adhérent" />
+                        </placeholder>
+
+                        <columns>
+                            <TableColumn fx:id="nameColumn" prefWidth="190" text="Adhérent" />
+
+                            <TableColumn fx:id="planColumn" prefWidth="130" text="Abonnement" />
+
+                            <TableColumn fx:id="dateColumn" prefWidth="130" text="Inscription" />
+
+                            <TableColumn fx:id="statusColumn" prefWidth="100" text="Statut" />
+                        </columns>
+
+                    </TableView>
+
+                </VBox>
+
+                <!-- ACTIONS RAPIDES -->
+
+                <VBox spacing="10" styleClass="content-card">
+
+                    <Label styleClass="section-tag" text="GESTION" />
+                    <Label styleClass="section-title" text="Actions rapides" />
+
+                    <FlowPane hgap="10" vgap="10">
+
+                        <Button onAction="#addMember" styleClass="primary-button" text="Ajouter un adhérent" />
+
+                        <Button onAction="#addPayment" styleClass="secondary-button" text="Enregistrer un paiement" />
+
+                        <Button onAction="#abonnements" styleClass="secondary-button" text="Voir les abonnements" />
+
+                    </FlowPane>
+
+                </VBox>
+
+                <Label styleClass="copyright" text="GymManager · Espace administrateur" />
+
+            </VBox>
+        </ScrollPane>
+    </center>
+   <left>
+         <TextFlow styleClass="logo">
+		    <Text styleClass="logo-gym" text="Gym" />
+		    <Text styleClass="logo-manager" text="Manager" />
+		</TextFlow>
+		
+		<Label styleClass="side-caption" text="NAVIGATION" />
+		
+		<Button maxWidth="Infinity" onAction="#dashboard" styleClass="nav-button, active" text="Tableau de bord" />
+		        <VBox prefWidth="220" spacing="8" styleClass="sidebar" BorderPane.alignment="CENTER">
+
+            <padding>
+                <Insets bottom="18" left="16" right="16" top="28" />
+            </padding>
+         <HBox prefHeight="100.0" prefWidth="200.0">
+            <children>
+				    <Text styleClass="logo-gym" text="Gym" />
+				    <Text styleClass="logo-manager" text="Manager" />
+            </children>
+         </HBox>
+         
+
+            <Button maxWidth="Infinity" onAction="#dashboard" styleClass="nav-button, active" text="Tableau de bord" />
+
+            <Button maxWidth="Infinity" onAction="#adherents" styleClass="nav-button" text="Adhérents" />
+
+            <Button maxWidth="Infinity" onAction="#abonnements" styleClass="nav-button" text="Abonnements" />
+
+            <Button maxWidth="Infinity" onAction="#paiements" styleClass="nav-button" text="Paiements" />
+
+            <Button maxWidth="Infinity" onAction="#alertes" styleClass="nav-button" text="Alertes" />
+
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Label styleClass="side-caption" text="Administrateur" />
+
+            <Button maxWidth="Infinity" onAction="#logout" styleClass="logout-button" text="Déconnexion" />
+
+        </VBox>
+   </left>
+
+</BorderPane>

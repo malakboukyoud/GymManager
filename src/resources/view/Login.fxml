@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="840.0" prefWidth="1550.0" stylesheets="@../style/login.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginController">
+
+    <center>
+
+        <HBox prefHeight="840.0" prefWidth="1550.0" spacing="0">
+
+            <!-- LEFT PANEL -->
+
+            <VBox minWidth="564" prefWidth="680.0" spacing="12" styleClass="left-panel" HBox.hgrow="NEVER">
+						
+						<!-- LOGO -->
+			<!-- LOGO -->
+			<VBox spacing="3">
+			    <HBox spacing="0">
+			        <Label styleClass="logo-gym" text="Gym" />
+			        <Label styleClass="logo-manager" text="Manager" />
+			    </HBox>
+			
+			    <Label styleClass="logo-subtitle" text="ESPACE ADMIN" />
+			</VBox>
+
+                <Region maxHeight="35" minHeight="35" />
+
+                <!-- ADMIN ACCESS -->
+
+                <Label styleClass="section-label" text="ACCÈS ADMINISTRATEUR" />
+
+                <!-- MAIN TITLE -->
+
+                <Label styleClass="main-title" text="Connexion" />
+
+                <Label styleClass="description" text="Accédez à votre espace de gestion." />
+
+                <Region maxHeight="8" minHeight="8" />
+
+                <!-- USERNAME -->
+
+                <Label styleClass="field-label" text="Identifiant" />
+
+                <TextField fx:id="txtIdentifiant" maxWidth="440" prefHeight="58" prefWidth="440" promptText="Votre identifiant" styleClass="login-field" />
+
+                <!-- PASSWORD -->
+
+                <Label styleClass="field-label" text="Mot de passe" />
+
+                <PasswordField fx:id="txtPassword" maxWidth="440" prefHeight="58" prefWidth="440" promptText="Votre mot de passe" styleClass="login-field" />
+
+                <Region maxHeight="5" minHeight="5" />
+                <Label fx:id="lblMessage" managed="false" maxWidth="440" styleClass="login-message" visible="false" wrapText="true" />
+                <!-- LOGIN BUTTON -->
+
+                <Button fx:id="btnLogin" onAction="#handleLogin" prefHeight="56" prefWidth="190" styleClass="login-button" text="🔒  Se connecter" />
+            <padding>
+               <Insets top="55.0" />
+            </padding>
+
+            </VBox>
+
+
+            <!-- RIGHT PANEL -->
+
+            <VBox minWidth="636" prefWidth="870.0" spacing="12" styleClass="right-panel" HBox.hgrow="NEVER">
+
+                <!-- DUMBBELL IMAGE -->
+
+                <ImageView fitHeight="381.0" fitWidth="577.0" preserveRatio="true" translateX="65.0" translateY="-40.0">
+    <image>
+        <Image url="@../../images/dumbbell.png" />
+    </image>
+</ImageView>
+                <Region maxHeight="5" minHeight="5" />
+
+                <!-- MAIN TEXT -->
+
+                <Label styleClass="right-title" text="Gestion sahla," translateY="-30.0" />
+
+                <Label styleClass="right-title" text="khdma mnadma." translateY="-30.0" />
+
+                <!-- DESCRIPTION -->
+
+                <Label maxWidth="540" styleClass="right-description" text="Adhérents, abonnements et gestion de paiment au même endroit." translateY="-30.0" wrapText="true" />
+            <HBox.margin>
+               <Insets />
+            </HBox.margin>
+            <padding>
+               <Insets top="55.0" />
+            </padding>
+
+            </VBox>
+
+        </HBox>
+
+    </center>
+
+</BorderPane>
