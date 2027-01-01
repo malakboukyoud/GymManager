@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" styleClass="page-background" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.PaiementController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label text="Paiements" styleClass="page-title"/>
+    <HBox spacing="10" styleClass="content-card">
+        <ComboBox fx:id="cbSouscription" promptText="Souscription" prefWidth="300"/>
+        <TextField fx:id="tfMontant" promptText="Montant (DH)" prefWidth="110"/>
+        <ComboBox fx:id="cbMode" prefWidth="130"/>
+        <DatePicker fx:id="dpDate" prefWidth="140"/>
+        <Button text="Ajouter" onAction="#ajouter" styleClass="primary-button" minWidth="90"/>
+    </HBox>
+    <TableView fx:id="table" VBox.vgrow="ALWAYS">
+        <columns>
+                <TableColumn fx:id="colAdherent" text="Adhérent" prefWidth="150"/>
+                <TableColumn fx:id="colDate" text="Date" prefWidth="150"/>
+                <TableColumn fx:id="colMontant" text="Montant" prefWidth="150"/>
+                <TableColumn fx:id="colMode" text="Mode" prefWidth="150"/>
+                <TableColumn fx:id="colStatut" text="Statut" prefWidth="150"/>
+        </columns>
+    </TableView>
+</VBox>

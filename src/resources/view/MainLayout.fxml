@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?xml-model href=""?>
+<BorderPane prefWidth="1200" prefHeight="750" stylesheets="@../style/app.css" styleClass="page-background"
+            xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.MainLayoutController">
+    <left>
+        <VBox spacing="8" prefWidth="210" styleClass="sidebar">
+            <padding><Insets top="22" right="12" bottom="20" left="12"/></padding>
+            <Label text="GymManager" styleClass="side-brand"/>
+            <Label text="ADMINISTRATION" styleClass="side-caption"/>
+            <Button fx:id="btnDashboard" text="Dashboard" onAction="#ouvrirDashboard" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button fx:id="btnAdherents" text="Adhérents" onAction="#ouvrirAdherents" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button fx:id="btnAbonnements" text="Abonnements" onAction="#ouvrirAbonnements" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button fx:id="btnPaiements" text="Paiements" onAction="#ouvrirPaiements" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button fx:id="btnAlertes" text="Alertes" onAction="#ouvrirAlertes" styleClass="nav-button" maxWidth="Infinity"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Button text="Déconnexion" onAction="#deconnecter" styleClass="nav-button" maxWidth="Infinity"/>
+        </VBox>
+    </left>
+    <center>
+        <BorderPane fx:id="root">
+            <top>
+                <HBox spacing="15" alignment="CENTER_RIGHT" styleClass="module-header">
+                    <padding><Insets top="12" right="20" bottom="12" left="20"/></padding>
+                    <Label text="🔔"/>
+                    <Label text="Admin" styleClass="field-label"/>
+                </HBox>
+            </top>
+        </BorderPane>
+    </center>
+</BorderPane>

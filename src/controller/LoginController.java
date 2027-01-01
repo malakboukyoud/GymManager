@@ -99,7 +99,7 @@ public class LoginController {
 
             FXMLLoader loader = new FXMLLoader(
                 getClass().getResource(
-                    "/resources/view/Abonnement.fxml"
+                    "/resources/view/MainLayout.fxml"
                 )
             );
 

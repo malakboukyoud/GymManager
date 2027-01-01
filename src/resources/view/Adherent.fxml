@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" styleClass="page-background" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.AdherentController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    <Label text="Adhérents" styleClass="page-title"/>
+    <HBox spacing="12">
+        <VBox styleClass="metric" HBox.hgrow="ALWAYS">
+            <Label text="TOTAL" styleClass="metric-label"/>
+            <Label fx:id="lblTotal" text="0" styleClass="metric-value"/>
+        </VBox>
+        <VBox styleClass="metric" HBox.hgrow="ALWAYS">
+            <Label text="ACTIFS" styleClass="metric-label"/>
+            <Label fx:id="lblActifs" text="0" styleClass="metric-value"/>
+        </VBox>
+        <VBox styleClass="metric" HBox.hgrow="ALWAYS">
+            <Label text="INACTIFS" styleClass="metric-label"/>
+            <Label fx:id="lblInactifs" text="0" styleClass="metric-value"/>
+        </VBox>
+    </HBox>
+    <HBox spacing="15" VBox.vgrow="ALWAYS">
+        <VBox spacing="10" styleClass="content-card" HBox.hgrow="ALWAYS">
+            <TextField fx:id="tfRecherche" promptText="Rechercher par nom ou prénom"/>
+            <TableView fx:id="table" VBox.vgrow="ALWAYS">
+                <columns>
+                <TableColumn fx:id="colNom" text="Nom" prefWidth="110"/>
+                <TableColumn fx:id="colPrenom" text="Prénom" prefWidth="110"/>
+                <TableColumn fx:id="colTelephone" text="Téléphone" prefWidth="110"/>
+                <TableColumn fx:id="colEmail" text="Email" prefWidth="110"/>
+                <TableColumn fx:id="colStatut" text="Statut" prefWidth="110"/>
+                </columns>
+            </TableView>
+        </VBox>
+        <ScrollPane fitToWidth="true" prefWidth="280" minWidth="280" style="-fx-background-color: transparent;">
+        <VBox spacing="8" styleClass="content-card">
+            <Label text="Fiche adhérent" styleClass="field-label"/>
+            <TextField fx:id="tfNom" promptText="Nom *"/>
+            <TextField fx:id="tfPrenom" promptText="Prénom *"/>
+            <TextField fx:id="tfTelephone" promptText="Téléphone"/>
+            <TextField fx:id="tfEmail" promptText="Email"/>
+            <TextField fx:id="tfAdresse" promptText="Adresse"/>
+            <DatePicker fx:id="dpNaissance" promptText="Date de naissance" maxWidth="Infinity"/>
+            <ComboBox fx:id="cbStatut" maxWidth="Infinity"/>
+            <TextField fx:id="tfNotes" promptText="Notes"/>
+            <Button text="Ajouter" onAction="#ajouter" styleClass="primary-button" maxWidth="Infinity"/>
+            <Button text="Modifier" onAction="#modifier" styleClass="secondary-button" maxWidth="Infinity"/>
+            <Button text="Supprimer" onAction="#supprimer" styleClass="danger-button" maxWidth="Infinity"/>
+            <Button text="Vider" onAction="#vider" styleClass="secondary-button" maxWidth="Infinity"/>
+        </VBox>
+        </ScrollPane>
+    </HBox>
+</VBox>
