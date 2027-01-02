@@ -1051,3 +1051,50 @@
     -fx-font-size: 22px;
     -fx-font-weight: bold;
 }
+/* ===== NAVBAR SPORT (Dashboard) ===== */
+.module-header.sport-header {
+    -fx-background-color: #102c23;
+    -fx-border-color: transparent transparent #d2f36b transparent;
+    -fx-border-width: 0 0 4 0;
+}
+.sport-header .sport-title {
+    -fx-text-fill: white;
+    -fx-font-family: "Bahnschrift";
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-font-style: italic;
+}
+.sport-header .sport-date { -fx-text-fill: #a9c4b5; -fx-font-size: 12px; }
+.sport-header .sport-stripe {
+    -fx-background-color: rgba(210,243,107,0.14);
+    -fx-min-width: 46; -fx-min-height: 46;
+}
+.sport-header .sport-stripe-fine {
+    -fx-background-color: rgba(210,243,107,0.35);
+    -fx-min-width: 14; -fx-min-height: 46;
+}
+.sport-header .sport-bell {
+    -fx-background-color: #234738;
+    -fx-background-radius: 10;
+    -fx-min-width: 42; -fx-min-height: 42;
+    -fx-cursor: hand;
+}
+.sport-header .sport-icon { -fx-fill: #d2f36b; }
+.sport-header .sport-badge {
+    -fx-background-color: #ff5a36;
+    -fx-background-radius: 99;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 6;
+    -fx-translate-x: 6; -fx-translate-y: -5;
+}
+.sport-header .sport-avatar {
+    -fx-background-color: #d2f36b;
+    -fx-background-radius: 99;
+    -fx-text-fill: #102c23;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 42; -fx-min-height: 42;
+}
+.sport-header .sport-user { -fx-text-fill: white; -fx-font-weight: bold; }
