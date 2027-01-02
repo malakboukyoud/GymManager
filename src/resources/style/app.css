@@ -1,4 +1,3 @@
-
 /* ========================================
    1. GENERAL
 ======================================== */
@@ -17,18 +16,10 @@
    2. SIDEBAR
 ======================================== */
 
-.sidebar,
-.login-panel {
+.sidebar {
     -fx-background-color: #102c23;
 }
 
-.side-brand {
-    -fx-text-fill: #d2f36b;
-    -fx-font-size: 20px;
-    -fx-font-weight: bold;
-}
-
-.side-caption,
 .hero-eyebrow {
     -fx-text-fill: #d2f36b;
     -fx-font-size: 10px;
@@ -251,35 +242,6 @@
 .success-label {
     -fx-text-fill: #28754b;
     -fx-font-size: 12px;
-}
-
-/* ========================================
-   10. LOGIN COMPONENTS
-======================================== */
-
-.login-root {
-    -fx-background-color: #fffefa;
-}
-
-.login-mark {
-    -fx-background-color: #d2f36b;
-    -fx-text-fill: #102c23;
-    -fx-padding: 12 20;
-    -fx-background-radius: 14;
-    -fx-font-size: 25px;
-    -fx-font-weight: bold;
-}
-
-.brand-title {
-    -fx-text-fill: #f5f7e9;
-    -fx-font-size: 25px;
-    -fx-font-weight: bold;
-}
-
-.login-subtitle,
-.copyright {
-    -fx-text-fill: #a5bcae;
-    -fx-font-size: 11px;
 }
 
 /* ========================================
@@ -768,50 +730,6 @@
     -fx-border-color: transparent;
 }
 
-/* SIDEBAR */
-
-.dashboard-root .sidebar {
-    -fx-background-color: #102c23;
-}
-
-.dashboard-root .side-brand {
-    -fx-text-fill: #d2f36b;
-    -fx-font-size: 20px;
-    -fx-font-weight: bold;
-}
-
-.dashboard-root .side-caption {
-    -fx-text-fill: #a5bcae;
-    -fx-font-size: 10px;
-    -fx-font-weight: bold;
-}
-
-.dashboard-root .nav-caption {
-    -fx-padding: 24 12 7 12;
-}
-
-.dashboard-root .nav-button,
-.dashboard-root .logout-button {
-    -fx-background-color: transparent;
-    -fx-text-fill: #dce8df;
-    -fx-alignment: CENTER_LEFT;
-    -fx-padding: 12 14;
-    -fx-background-radius: 9;
-    -fx-font-size: 13px;
-    -fx-cursor: hand;
-}
-
-.dashboard-root .nav-button:hover,
-.dashboard-root .logout-button:hover {
-    -fx-background-color: #234738;
-}
-
-.dashboard-root .nav-button.active {
-    -fx-background-color: #d2f36b;
-    -fx-text-fill: #102c23;
-    -fx-font-weight: bold;
-}
-
 /* HEADER */
 
 .dashboard-root .breadcrumb {
@@ -826,27 +744,7 @@
 /* HERO */
 
 .dashboard-root .hero {
-    -fx-background-color: #173b30;
-    -fx-background-radius: 18;
-    -fx-padding: 26;
     -fx-min-height: 150;
-}
-
-.dashboard-root .hero-eyebrow {
-    -fx-text-fill: #d2f36b;
-    -fx-font-size: 10px;
-    -fx-font-weight: bold;
-}
-
-.dashboard-root .hero-title {
-    -fx-text-fill: #f5f7e9;
-    -fx-font-size: 34px;
-    -fx-font-weight: bold;
-}
-
-.dashboard-root .hero-desc {
-    -fx-text-fill: #c5d6c6;
-    -fx-font-size: 14px;
 }
 
 .dashboard-root .hero-badge {
@@ -859,21 +757,6 @@
 }
 
 /* STATISTICS */
-
-.dashboard-root .metric,
-.dashboard-root .content-card {
-    -fx-background-color: #fffefa;
-    -fx-border-color: #dedfd4;
-    -fx-border-radius: 13;
-    -fx-background-radius: 13;
-    -fx-padding: 18;
-}
-
-.dashboard-root .metric-label {
-    -fx-text-fill: #68746b;
-    -fx-font-size: 10px;
-    -fx-font-weight: bold;
-}
 
 .dashboard-root .metric-value,
 .dashboard-root .revenue-total {
@@ -1034,67 +917,94 @@
 
 /* SCROLLBAR */
 
-.dashboard-root .scroll-bar .thumb {
-    -fx-background-color: #c8d0c0;
-    -fx-background-radius: 10;
-}
-.dashboard-root .logo-gym {
-    -fx-fill: #D2F36B;
-    -fx-font-family: "Segoe UI";
-    -fx-font-size: 22px;
-    -fx-font-weight: bold;
-}
+/* ========================================
+   NAVBAR (cloche + Admin)
+======================================== */
 
-.dashboard-root .logo-manager {
-    -fx-fill: #000000;
-    -fx-font-family: "Segoe UI";
-    -fx-font-size: 22px;
-    -fx-font-weight: bold;
-}
-/* ===== NAVBAR SPORT (Dashboard) ===== */
-.module-header.sport-header {
-    -fx-background-color: #102c23;
-    -fx-border-color: transparent transparent #d2f36b transparent;
-    -fx-border-width: 0 0 4 0;
-}
-.sport-header .sport-title {
-    -fx-text-fill: white;
-    -fx-font-family: "Bahnschrift";
-    -fx-font-size: 26px;
-    -fx-font-weight: bold;
-    -fx-font-style: italic;
-}
-.sport-header .sport-date { -fx-text-fill: #a9c4b5; -fx-font-size: 12px; }
-.sport-header .sport-stripe {
-    -fx-background-color: rgba(210,243,107,0.14);
-    -fx-min-width: 46; -fx-min-height: 46;
-}
-.sport-header .sport-stripe-fine {
-    -fx-background-color: rgba(210,243,107,0.35);
-    -fx-min-width: 14; -fx-min-height: 46;
-}
-.sport-header .sport-bell {
-    -fx-background-color: #234738;
-    -fx-background-radius: 10;
-    -fx-min-width: 42; -fx-min-height: 42;
+.admin-header .admin-bell {
+    -fx-background-color: #eef2e6;
+    -fx-background-radius: 8;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
+    -fx-padding: 4;
     -fx-cursor: hand;
 }
-.sport-header .sport-icon { -fx-fill: #d2f36b; }
-.sport-header .sport-badge {
-    -fx-background-color: #ff5a36;
+
+.admin-header .admin-icon {
+    -fx-fill: #102c23;
+    -fx-scale-x: 0.85;
+    -fx-scale-y: 0.85;
+}
+
+.admin-header .admin-badge {
+    -fx-background-color: #d9443a;
     -fx-background-radius: 99;
     -fx-text-fill: white;
     -fx-font-size: 11px;
     -fx-font-weight: bold;
     -fx-padding: 0 6;
-    -fx-translate-x: 6; -fx-translate-y: -5;
+    -fx-translate-x: 6;
+    -fx-translate-y: -5;
 }
-.sport-header .sport-avatar {
-    -fx-background-color: #d2f36b;
+
+.admin-header .admin-avatar {
+    -fx-background-color: #102c23;
     -fx-background-radius: 99;
-    -fx-text-fill: #102c23;
+    -fx-text-fill: #d2f36b;
+    -fx-font-size: 12px;
     -fx-font-weight: bold;
     -fx-alignment: center;
-    -fx-min-width: 42; -fx-min-height: 42;
+    -fx-min-width: 32;
+    -fx-min-height: 32;
 }
-.sport-header .sport-user { -fx-text-fill: white; -fx-font-weight: bold; }
+
+.admin-header .admin-user {
+    -fx-text-fill: #102c23;
+    -fx-font-weight: bold;
+}
+
+/* ========================================
+   LOGO ET MENU DE LA SIDEBAR
+======================================== */
+
+.sidebar .logo-gym,
+.sidebar .logo-manager {
+    -fx-font-family: "Arial";
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.sidebar .logo-gym { -fx-text-fill: #C7EC5E; }
+.sidebar .logo-manager { -fx-text-fill: white; }
+
+.sidebar .logo-subtitle {
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #999e99;
+}
+
+.sidebar .menu-icon { -fx-fill: #dce8df; }
+.sidebar .nav-button.active .menu-icon { -fx-fill: #102c23; }
+
+/* BOUTON DECONNEXION */
+.logout-red {
+    -fx-background-color: transparent;
+    -fx-border-color: #ff6b5e;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-text-fill: #ff6b5e;
+    -fx-font-weight: bold;
+    -fx-padding: 11 14;
+    -fx-cursor: hand;
+}
+
+.logout-red .logout-icon { -fx-fill: #ff6b5e; }
+
+.logout-red:hover {
+    -fx-background-color: #d9443a;
+    -fx-border-color: #d9443a;
+    -fx-text-fill: white;
+}
+
+.logout-red:hover .logout-icon { -fx-fill: white; }

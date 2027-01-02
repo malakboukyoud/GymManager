@@ -3,30 +3,49 @@
 <?import javafx.geometry.Insets?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
 
 <?xml-model href=""?>
 <BorderPane prefWidth="1200" prefHeight="750" stylesheets="@../style/app.css" styleClass="page-background"
             xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
             fx:controller="controller.MainLayoutController">
     <left>
-        <VBox spacing="8" prefWidth="210" styleClass="sidebar">
-            <padding><Insets top="22" right="12" bottom="20" left="12"/></padding>
-            <Label text="GymManager" styleClass="side-brand"/>
-            <Label text="ADMINISTRATION" styleClass="side-caption"/>
-            <Button fx:id="btnDashboard" text="Dashboard" onAction="#ouvrirDashboard" styleClass="nav-button" maxWidth="Infinity"/>
-            <Button fx:id="btnAdherents" text="Adhérents" onAction="#ouvrirAdherents" styleClass="nav-button" maxWidth="Infinity"/>
-            <Button fx:id="btnAbonnements" text="Abonnements" onAction="#ouvrirAbonnements" styleClass="nav-button" maxWidth="Infinity"/>
-            <Button fx:id="btnPaiements" text="Paiements" onAction="#ouvrirPaiements" styleClass="nav-button" maxWidth="Infinity"/>
-            <Button fx:id="btnAlertes" text="Alertes" onAction="#ouvrirAlertes" styleClass="nav-button" maxWidth="Infinity"/>
+        <VBox spacing="8" prefWidth="220" styleClass="sidebar">
+            <padding><Insets top="0" right="12" bottom="20" left="12"/></padding>
+            <VBox alignment="CENTER_LEFT" minHeight="46" prefHeight="46">
+                <HBox alignment="CENTER_LEFT">
+                    <Label text="Gym" minWidth="-Infinity" styleClass="logo-gym" style="-fx-font-size: 24px;"/>
+                    <Label text="Manager" minWidth="-Infinity" styleClass="logo-manager" style="-fx-font-size: 24px;"/>
+                </HBox>
+                <Label text="ESPACE ADMIN" styleClass="logo-subtitle" style="-fx-font-size: 11px;"/>
+            </VBox>
+            <Region minHeight="36"/>
+            <Button fx:id="btnDashboard" text="Tableau de bord" onAction="#ouvrirDashboard" styleClass="nav-button" maxWidth="Infinity" graphicTextGap="14">
+                <graphic><StackPane minWidth="20" prefWidth="20"><SVGPath styleClass="menu-icon" content="M3 3h8v8H3z M13 3h8v5h-8z M13 10h8v11h-8z M3 13h8v8H3z"/></StackPane></graphic>
+            </Button>
+            <Button fx:id="btnAdherents" text="Adhérents" onAction="#ouvrirAdherents" styleClass="nav-button" maxWidth="Infinity" graphicTextGap="14">
+                <graphic><StackPane minWidth="20" prefWidth="20"><SVGPath styleClass="menu-icon" content="M8 8a4 4 0 1 0 8 0 4 4 0 1 0-8 0z M4 21c0-4 3.5-7 8-7s8 3 8 7z"/></StackPane></graphic>
+            </Button>
+            <Button fx:id="btnAbonnements" text="Abonnements" onAction="#ouvrirAbonnements" styleClass="nav-button" maxWidth="Infinity" graphicTextGap="14">
+                <graphic><StackPane minWidth="20" prefWidth="20"><SVGPath styleClass="menu-icon" content="M3 5h18v3H3z M3 10h18v9H3z"/></StackPane></graphic>
+            </Button>
+            <Button fx:id="btnPaiements" text="Paiements" onAction="#ouvrirPaiements" styleClass="nav-button" maxWidth="Infinity" graphicTextGap="14">
+                <graphic><StackPane minWidth="20" prefWidth="20"><SVGPath styleClass="menu-icon" content="M2 6h20v12H2z M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0z"/></StackPane></graphic>
+            </Button>
+            <Button fx:id="btnAlertes" text="Alertes" onAction="#ouvrirAlertes" styleClass="nav-button" maxWidth="Infinity" graphicTextGap="14">
+                <graphic><StackPane minWidth="20" prefWidth="20"><SVGPath styleClass="menu-icon" content="M12 2a6 6 0 0 0-6 6v4l-2 4v1h16v-1l-2-4V8a6 6 0 0 0-6-6z M10 19a2 2 0 0 0 4 0z"/></StackPane></graphic>
+            </Button>
             <Region VBox.vgrow="ALWAYS"/>
-            <Button text="Déconnexion" onAction="#deconnecter" styleClass="nav-button" maxWidth="Infinity"/>
+            <Button text="Déconnexion" onAction="#deconnecter" styleClass="logout-red" maxWidth="Infinity" graphicTextGap="10">
+                <graphic><StackPane minWidth="20" prefWidth="20"><SVGPath styleClass="logout-icon" content="M4 3h7v2H6v14h5v2H4z M15 7l5 5-5 5-1.4-1.4 2.6-2.6H9v-2h7.2l-2.6-2.6z"/></StackPane></graphic>
+            </Button>
         </VBox>
     </left>
     <center>
         <BorderPane fx:id="root">
             <top>
                 <HBox spacing="15" alignment="CENTER_RIGHT" styleClass="module-header">
-                    <padding><Insets top="12" right="20" bottom="12" left="20"/></padding>
+                    <padding><Insets top="7" right="20" bottom="7" left="20"/></padding>
                     <Label text="🔔"/>
                     <Label text="Admin" styleClass="field-label"/>
                 </HBox>

@@ -1,9 +1,6 @@
 package controller;
 
 import java.io.IOException;
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
-import java.util.Locale;
 
 import dao.NotificationDAO;
 
@@ -21,9 +18,7 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.Region;
 import javafx.scene.layout.StackPane;
-import javafx.scene.layout.VBox;
 import javafx.scene.shape.SVGPath;
-import javafx.scene.transform.Shear;
 
 public class MainLayoutController {
 
@@ -35,9 +30,9 @@ public class MainLayoutController {
     // Dashboard : cloche + Admin. Autres pages : retour + titre
     private void changerBarre(String nom) {
         HBox barre = (HBox) root.getTop();
-        barre.getStyleClass().remove("sport-header");
+        barre.getStyleClass().remove("admin-header");
         if (nom.equals("Dashboard")) {
-            barreSport(barre);
+            barreAdmin(barre);
             return;
         }
         Button retour = new Button("← Tableau de bord");
@@ -76,26 +71,18 @@ public class MainLayoutController {
         }
     }
 
-    // Barre "sport" du Dashboard
-    private void barreSport(HBox barre) {
-        Label titre = new Label("Salut Admin, prêt pour la séance ?");
-        titre.getStyleClass().add("sport-title");
-
-        String jour = LocalDate.now().format(
-                DateTimeFormatter.ofPattern("EEEE d MMMM yyyy", Locale.FRANCE));
-        Label date = new Label(jour.substring(0, 1).toUpperCase() + jour.substring(1));
-        date.getStyleClass().add("sport-date");
-
+    // Barre du Tableau de bord
+    private void barreAdmin(HBox barre) {
         Region espace = new Region();
         HBox.setHgrow(espace, Priority.ALWAYS);
 
         SVGPath icone = new SVGPath();
         icone.setContent("M12 2a6 6 0 0 0-6 6v4l-2 4v1h16v-1l-2-4V8a6 6 0 0 0-6-6z"
                 + "M10 19a2 2 0 0 0 4 0z");
-        icone.getStyleClass().add("sport-icon");
+        icone.getStyleClass().add("admin-icon");
         Button cloche = new Button();
         cloche.setGraphic(icone);
-        cloche.getStyleClass().add("sport-bell");
+        cloche.getStyleClass().add("admin-bell");
         cloche.setOnAction(e -> ouvrirAlertes());
         StackPane zoneCloche = new StackPane(cloche);
 
@@ -104,30 +91,20 @@ public class MainLayoutController {
                 .filter(n -> !n.isLu() && !n.isArchive()).count();
         if (nonLues > 0) {
             Label badge = new Label(Long.toString(nonLues));
-            badge.getStyleClass().add("sport-badge");
+            badge.getStyleClass().add("admin-badge");
             badge.setMouseTransparent(true);
             StackPane.setAlignment(badge, Pos.TOP_RIGHT);
             zoneCloche.getChildren().add(badge);
         }
 
         Label avatar = new Label("A");
-        avatar.getStyleClass().add("sport-avatar");
+        avatar.getStyleClass().add("admin-avatar");
         Label nom = new Label("Admin");
-        nom.getStyleClass().add("sport-user");
+        nom.getStyleClass().add("admin-user");
 
-        barre.getStyleClass().add("sport-header");
+        barre.getStyleClass().add("admin-header");
         barre.setAlignment(Pos.CENTER_LEFT);
-        barre.getChildren().setAll(new VBox(2, titre, date), espace,
-                bande("sport-stripe"), bande("sport-stripe-fine"),
-                zoneCloche, avatar, nom);
-    }
-
-    // bande inclinee decorative
-    private Region bande(String style) {
-        Region r = new Region();
-        r.getStyleClass().add(style);
-        r.getTransforms().add(new Shear(-0.45, 0));
-        return r;
+        barre.getChildren().setAll(espace, zoneCloche, avatar, nom);
     }
 
     private void ouvrir(String nom, Button bouton) {
